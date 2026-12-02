@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9eef2;
+    padding: 30px 15px;
+}
+
+h1 {
+    text-align: center;
+    color: #34495e;
+    margin-bottom: 30px;
+}
+
+/* PLANTA BAIXA */
+.planta {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    aspect-ratio: 651 / 278;
+    margin: auto;
+    background: white;
+    border: 4px solid #34495e;
+    border-radius: 8px;
+    overflow: visible;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+.planta img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 4px;
+}
+
+/* CÔMODOS CLICÁVEIS */
+.comodo {
+    position: absolute;
+    z-index: 2;
+}
+
+.comodo summary {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    border: 2px solid #3498db;
+    background: rgba(52, 152, 219, 0.08);
+    list-style: none;
+}
+
+.comodo summary::-webkit-details-marker {
+    display: none;
+}
+
+.comodo summary:hover {
+    background: rgba(255, 220, 50, 0.4);
+    border: 3px solid #e0ae35;
+}
+
+/* JANELA COM OS OBJETOS */
+.objetos {
+    position: absolute;
+    top: 10%;
+    left: 10%;
+    min-width: 190px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #3498db;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+    z-index: 10;
+    color: #34495e;
+}
+
+.objetos h3 {
+    color: #2980b9;
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.objetos p {
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+/* POSIÇÃO DOS CÔMODOS */
+.recepcao {
+    left: 1.2%;
+    top: 6%;
+    width: 28.5%;
+    height: 38%;
+}
+
+.escritorio {
+    left: 30%;
+    top: 6%;
+    width: 68.5%;
+    height: 38%;
+}
+
+.reunioes {
+    left: 1.2%;
+    top: 45%;
+    width: 46.5%;
+    height: 49%;
+}
+
+.copa {
+    left: 47.8%;
+    top: 45%;
+    width: 25%;
+    height: 49%;
+}
+
+.banheiro {
+    left: 73.5%;
+    top: 45%;
+    width: 25%;
+    height: 49%;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    body {
+        padding: 15px 5px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    .objetos {
+        min-width: 130px;
+        padding: 8px;
+    }
+
+    .objetos h3 {
+        font-size: 13px;
+    }
+
+    .objetos p {
+        font-size: 11px;
+    }
+}
